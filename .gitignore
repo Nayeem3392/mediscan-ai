@@ -1,0 +1,16 @@
+# Virtual environment (huge, never upload)
+venv/
+
+# Secret keys (NEVER upload this!)
+.streamlit/
+secrets.toml
+
+# Large datasets (GitHub rejects >100MB files)
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/

@@ -1,0 +1,8 @@
+streamlit
+supabase
+easyocr
+Pillow
+numpy
+rapidfuzz
+gTTS
+google-generativeai
