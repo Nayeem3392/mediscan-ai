@@ -1,0 +1,12 @@
+[project]
+name = "mediscan-ai"
+version = "3.0.0"
+description = "Scan a medicine photo and get a plain-language explanation in 10 Indian languages."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

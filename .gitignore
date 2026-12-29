@@ -1,16 +1,20 @@
-# Virtual environment (huge, never upload)
+# Secrets — never commit these
+.streamlit/secrets.toml
+secrets.toml
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
 venv/
 
-# Secret keys (NEVER upload this!)
-.streamlit/
-secrets.toml
-
-# Large datasets (GitHub rejects >100MB files)
+# Large datasets (GitHub rejects files > 100 MB) — keep the sample only
 *.csv
+!data/sample_medicines.csv
 
-# Python cache
-__pycache__/
-*.pyc
-
-# VS Code settings
-.vscode/
+# Tooling / OS
+.idea/
+.DS_Store
+Thumbs.db
+*.lnk
